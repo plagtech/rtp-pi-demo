@@ -1,0 +1,13 @@
+[Unit]
+Description=RTP ServoBot
+After=network.target
+
+[Service]
+WorkingDirectory=/home/pi/rtp-pi-demo
+ExecStart=/usr/bin/npx ts-node index.ts
+Restart=always
+User=pi
+EnvironmentFile=/home/pi/rtp-pi-demo/.env
+
+[Install]
+WantedBy=multi-user.target

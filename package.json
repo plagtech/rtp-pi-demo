@@ -1,0 +1,33 @@
+{
+  "name": "rtp-pi-demo",
+  "version": "1.0.0",
+  "description": "Raspberry Pi servo robot — accepts x402 payments to move physical hardware",
+  "main": "index.ts",
+  "scripts": {
+    "start": "ts-node index.ts",
+    "dev": "ts-node index.ts"
+  },
+  "keywords": [
+    "rtp", "raspberry-pi", "servo", "x402", "spraay",
+    "robotics", "ai-agents", "depin", "usdc"
+  ],
+  "author": "Spraay Protocol",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/plagtech/rtp-pi-demo.git"
+  },
+  "dependencies": {
+    "@spraay/rtp-sdk": "^0.1.0",
+    "dotenv": "^16.0.0",
+    "pigpio": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
